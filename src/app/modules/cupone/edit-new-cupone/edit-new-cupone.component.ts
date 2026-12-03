@@ -131,13 +131,13 @@ export class EditNewCuponeComponent implements OnInit {
   }
 
   removeProduct(product){
-    let INDEX = this.products_selected.findIndex(item => item.id == product._id);
+    let INDEX = this.products_selected.findIndex(item => item.id == product.id);
     if (INDEX != -1) {
       this.products_selected.splice(INDEX,1);
     }
   }
   removeCategorie(categorie){
-    let INDEX = this.categories_selected.findIndex(item => item.id == categorie._id);
+    let INDEX = this.categories_selected.findIndex(item => item.id == categorie.id);
     if (INDEX != -1) {
       this.categories_selected.splice(INDEX,1);
     }
@@ -172,11 +172,11 @@ export class EditNewCuponeComponent implements OnInit {
     let CATEGORIES = [];
 
     this.products_selected.forEach(element => {
-      PRODUCTS.push({_id: element._id});
+      PRODUCTS.push({_id: element.id});
     });
 
     this.categories_selected.forEach(element => {
-      CATEGORIES.push({_id: element._id});
+      CATEGORIES.push({_id: element.id});
     });
 
 
